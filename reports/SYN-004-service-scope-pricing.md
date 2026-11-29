@@ -21,6 +21,12 @@ For one approved offer, the Starter Pack provides:
 
 The service does not guarantee sales, reach, bookings, engagement, or any other business result.
 
+### Revision definition
+
+One consolidated revision means **one batch of requested changes submitted together** after the Owner/client receives the draft. The batch may correct or refine the approved offer, copy, layout, or factual details within the existing brief.
+
+A completely new design, a new promotional offer, a new format not included in the approved scope, or a major change in creative direction is outside the included revision. It must be treated as additional work and requires separate written Owner approval before it is started, priced, promised, or delivered.
+
 ## 2. Draft pilot pricing and maximum time budgets
 
 These are unvalidated test-price ranges, not approved public prices. They remain provisional until the Owner approves a final price or pricing rule.
@@ -50,6 +56,16 @@ The standard pilot delivery is digital and includes:
 Editable design source files are **not included by default**. Transfer of a Canva, vector, layered, or other working source file requires separate written Owner approval and a written agreement about the file format, handover, and any applicable price.
 
 The working source file remains in the controlled production workspace unless a transfer is approved. Third-party fonts, templates, stock images, icons, and other assets may only be included or transferred where their licence permits that use. Keep proof of licence or owner permission for every non-original asset.
+
+### Artwork ownership and usage rights
+
+Operationally, no ownership transfer occurs automatically. Unless a different arrangement is approved in writing, the Owner/SYNTRIX retains control of the rights it lawfully holds in the final exported artwork, and the customer receives a limited, non-exclusive permission to use the final PNG/JPG artwork for the approved purpose and channels stated in the written scope. The customer may use those exported files for its own approved promotional communication, subject to any third-party asset licence, platform rule, or other applicable restriction.
+
+The customer does not automatically receive editable source files, working files, unused concepts, templates, fonts, stock assets, or the underlying production workspace. Editable source-file delivery or transfer of any additional ownership interest requires separate written Owner approval and a written arrangement that identifies the files, rights, licence limits, and any applicable price.
+
+SYNTRIX must not state that a customer owns more rights than the underlying assets permit. Third-party fonts, templates, stock images, icons, and AI-tool outputs may have non-transferable or limited licences. Keep the relevant licence or permission record privately and do not transfer a third-party asset unless its licence allows the intended use and transfer.
+
+These are operational drafting rules, not a legal opinion. Any ownership transfer, exclusive licence, special licence, portfolio permission, or customer-facing rights statement requires appropriate South African professional review and written Owner approval.
 
 ## 4. Payment, VAT, cancellation, and refund terms for approval
 
@@ -130,7 +146,15 @@ Before SYNTRIX uses this service with any business, the Owner must approve in wr
 
 The pricing, VAT, payment, refund, licensing, consumer-law, and data-protection provisions require appropriate South African professional review before being used as customer-facing terms. This report is an internal planning document, not legal, tax, or financial advice.
 
-## 10. Definition of done
+## 10. Age, trusted-adult, and legal-responsibility safeguards
+
+If the Owner is under 18, an appropriate trusted adult must be involved before contracts, business registration, tax decisions, payment arrangements, customer commitments, platform accounts, or other legally or financially significant steps. The Owner must identify the appropriate adult support and obtain any required permissions before proceeding.
+
+Contracts, business registration, tax, payment arrangements, consumer obligations, data-protection duties, licensing, and legal responsibility require appropriate South African professional review. Do not assume that this report establishes capacity, registration, tax treatment, enforceability, or compliance.
+
+Never bypass a platform's age, identity, verification, or account restrictions. AI agents may research, draft, build, test, and recommend, but they may not sign agreements, accept payments, open or control accounts on another person's behalf, or make legal commitments.
+
+## 11. Definition of done
 
 SYN-004 is ready for review when the scope, exclusions, provisional pricing, maximum time budgets, exceedance review, deliverable formats, source-file ownership, payment/VAT/cancellation/refund controls, asset licensing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
 

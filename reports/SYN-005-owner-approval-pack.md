@@ -124,7 +124,15 @@ No retention period should be represented as legally sufficient without South Af
 
 The Owner and a South African privacy/compliance adviser must confirm the final retention period, deletion exceptions, responsible party, operator relationships, security safeguards, and response process for data-subject requests.
 
-## 8. Proposed prospect criteria
+## 8. Age, trusted-adult, and legal-responsibility safeguards
+
+If the Owner is under 18, an appropriate trusted adult must be involved before any consent request, contract, business registration, tax decision, payment arrangement, customer commitment, platform account action, or other legally or financially significant step. The Owner must identify the appropriate adult support and obtain any required permissions before proceeding.
+
+Contracts, business registration, tax, payment arrangements, consumer obligations, data-protection duties, licensing, and legal responsibility require appropriate South African professional review. Do not assume that this pack establishes capacity, registration, tax treatment, enforceability, or legal compliance.
+
+Never bypass a platform's age, identity, verification, or account restrictions. AI agents may research, draft, build, test, and recommend, but they may not sign agreements, accept payments, open or control accounts on another person's behalf, or make legal commitments.
+
+## 9. Proposed prospect criteria
 
 A prospect may be considered only after the consent process is approved and should meet most of the following criteria:
 
@@ -136,7 +144,7 @@ A prospect may be considered only after the consent process is approved and shou
 
 Exclude businesses where contact would require scraping private data, bypassing platform rules, sending bulk unsolicited messages, making regulated claims, handling payments, or promising results.
 
-## 9. Owner approval record
+## 10. Owner approval record
 
 Before any contact, the Owner must approve all of the following:
 
@@ -148,6 +156,8 @@ Before any contact, the Owner must approve all of the following:
 - Private consent and suppression register, access controls, retention rule, and deletion process.
 - Decline, silence, withdrawal, complaint, and stop-contact procedure.
 - Applicable POPIA, CPA, platform, age, and privacy requirements after professional review.
+- Appropriate trusted-adult involvement where the Owner is under 18.
+- South African professional review of contracts, business registration, tax, payment arrangements, consumer obligations, and legal responsibility.
 - The rule that no payment, contract, promise, or client commitment may be made by an agent.
 - The rule that no sample, price, attachment, publication, or marketing message is shared without separate approval.
 
@@ -166,7 +176,7 @@ Date:
 Notes:
 ```
 
-## 10. Current status and blockers
+## 11. Current status and blockers
 
 - **Outreach:** Not started.
 - **Consent requests:** Not started.
