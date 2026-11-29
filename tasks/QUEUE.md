@@ -5,7 +5,7 @@ Statuses: `TODO`, `IN_PROGRESS`, `BLOCKED`, `REVIEW`, `DONE`.
 | ID | Task | Agent | Status | Acceptance criteria |
 |---|---|---|---|---|
 | SYN-001 | Inspect repository and confirm safe collaboration workflow with Manus | Manus | DONE | Manus confirms repository access, branch, and proposed file workflow; no secrets exposed. Evidence: [reports/SYN-001-report.md](../reports/SYN-001-report.md) |
-| SYN-002 | Research 3 South African small-business segments for a zero-cost-first creative service | Manus | TODO | Evidence-based comparison, likely needs, free-tool workflow, risks, and recommendation |
+| SYN-002 | Research 3 South African small-business segments for a zero-cost-first creative service | Manus | DONE | Evidence-based comparison, likely needs, free-tool workflow, risks, and recommendation. Evidence: [reports/SYN-002-segment-research.md](../reports/SYN-002-segment-research.md) |
 | SYN-003 | Draft 2 sample promotional concepts for one selected segment | Manus | TODO | Editable copy/layout brief, clearly marked sample, no fake business claims |
 | SYN-004 | Review service scope, quality checklist, and draft pricing | ChatGPT | TODO | Clear deliverables, exclusions, assumptions, and Owner approval checkpoint |
 | SYN-005 | Prepare Owner approval pack for any prospect outreach | ChatGPT | TODO | Draft message and prospect criteria; no message sent |
