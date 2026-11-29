@@ -11,6 +11,14 @@ This pack is a draft for Owner review. It does not authorize outreach. No prospe
 
 Request Owner approval for a small, respectful test of the Local Food Promo Starter Pack described in `reports/SYN-004-service-scope-pricing.md`. The proposed test would use a limited number of suitable local businesses and a short, transparent message. The Owner decides whether any outreach occurs.
 
+## Alignment with the latest Owner feedback
+
+This pack now reflects the revised SYN-004 pilot economics and safeguards. The unvalidated test-price ranges are one graphic at **R120–R180**, a two-graphic Starter Pack at **R250–R350**, an additional graphic at **R80–R120**, an extra revision at **R50–R80**, and copy only at **R60–R100**. These are not approved public prices and must not be shown to a prospect until the Owner approves a final price or pricing rule.
+
+If a pilot is approved, time spent, design time, communication time, revision time, direct costs, payment fees, money actually received, and effective hourly return must be tracked privately in an Owner-controlled sheet. Customer and job records must not be stored in this public GitHub repository, and profitability must not be assumed before real pilot data supports it.
+
+The proposed work must start with free tools. No credits, subscriptions, upgrades, or paid features may be purchased. If a free feature is unavailable, use a manual alternative or stop for Owner guidance. Any payment method must be checked for availability, fees, and age requirements; no platform restriction may be bypassed and no funds may be accepted without an appropriate approved arrangement.
+
 ## Proposed prospect criteria
 
 A prospect should meet most of the following criteria:
@@ -79,7 +87,10 @@ Regards,
 Before any outreach, the Owner must approve all of the following:
 
 - The service scope and exclusions in SYN-004.
-- The draft price or a decision to quote only after a conversation.
+- The final pilot price or pricing rule within the revised SYN-004 ranges, or a decision to quote only after a conversation.
+- The private time-and-cost tracking method and the rule that profitability is not assumed.
+- The free-tool workflow and the decision not to purchase credits, subscriptions, upgrades, or paid features.
+- The approved payment arrangement, including availability, fees, and age requirements, if payment is later considered.
 - The exact prospect list and each public contact channel.
 - The final outreach message and any follow-up wording.
 - The sender identity and reply-handling process.
