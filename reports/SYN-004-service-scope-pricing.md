@@ -159,3 +159,149 @@ Never bypass a platform's age, identity, verification, or account restrictions. 
 SYN-004 is ready for review when the scope, exclusions, provisional pricing, maximum time budgets, exceedance review, deliverable formats, source-file ownership, payment/VAT/cancellation/refund controls, asset licensing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
 
 **Current status remains:** `REVIEW`.
+
+## 12. Post-consent customer journey
+
+The following is a proposed internal journey. Every step remains subject to the Owner's explicit approval, and no step authorizes external activity by itself.
+
+1. **Consent evidence:** SYN-005 records clear, channel-specific consent privately before any marketing follow-up. Public contact details are not consent.
+2. **Enquiry:** The Owner or an Owner-approved person records the enquiry privately and sends the post-consent response template from SYN-005 only after checking the suppression register.
+3. **Quotation:** The Owner reviews and approves a written quotation using the template below. The quote states scope, price, time budget, revision limit, formats, rights, payment terms, expiry, and cancellation/refund treatment.
+4. **Intake:** The customer supplies approved business information, images, permissions, and instructions using the intake template. Missing or unclear information pauses production.
+5. **Payment confirmation:** If a paid pilot is approved, the Owner verifies cleared funds using the procedure below. A screenshot, promise, or pending transaction is not treated as payment confirmation.
+6. **Production and review:** Work is completed within the approved scope and time budget. If the budget may be exceeded, work pauses for Owner review.
+7. **Delivery:** The Owner reviews factual accuracy and approves the delivery channel. Final files are shared only according to the approved quote and rights arrangement.
+8. **Feedback and closeout:** The customer has the stated feedback period. The Owner records completion, actual time, costs, payment, feedback, and any complaint privately. A testimonial or portfolio use requires separate permission.
+
+## 13. Commercial viability, success criteria, and stop criteria
+
+The current price ranges remain provisional. Before any paid pilot, the Owner should choose a final price and approve a minimum effective hourly-return floor. The proposed internal floor is **R150 per hour after direct costs**, subject to Owner and professional review. This is a management threshold, not a promise or market fact.
+
+For each job, calculate:
+
+```text
+(money actually received − direct costs and payment fees) ÷ total actual hours
+```
+
+**Proposed pilot success criteria for Owner approval:** after three completed, approved pilot jobs, at least two are delivered within the relevant time budget; the average effective hourly return is at or above the approved floor; there are no unresolved complaints, payment disputes, privacy incidents, or licensing problems; and the Owner has enough information to decide whether to continue, change the scope, or stop. No revenue, demand, or profitability is assumed before those criteria are tested.
+
+**Stop and review immediately** if there is an unapproved contact, payment, commitment, privacy incident, breach, rights complaint, suspected fraud, age/identity issue, or legal uncertainty. The Owner should also pause the pilot if two jobs fall below the approved hourly floor, if a job exceeds its time budget without approval, if no suitable paid work is obtained after the Owner-approved test window, or if the work repeatedly requires out-of-scope effort. The Owner decides whether to revise, seek advice, or close the pilot.
+
+## 14. Feedback deadlines and inactive-job rules
+
+The included revision is one consolidated batch submitted together within **five working days** after the draft is sent, unless the written quote states a different period. Feedback received in multiple disconnected batches may be treated as additional work after Owner review.
+
+If no required customer feedback or information is received for **five working days**, pause the job and send no automatic reminder unless the Owner approves one. If the job remains inactive for **15 working days**, mark it inactive in the private job record and close the working file. Restarting an inactive job requires a new Owner-approved scope, time budget, price, and delivery date. No automatic fee, refund, or forfeiture is promised; the written quote and applicable law control after review.
+
+## 15. Quotation template
+
+This is an internal template. It is not a contract and must be reviewed by the Owner and an appropriate South African adviser before customer use.
+
+```text
+QUOTATION — DRAFT FOR OWNER APPROVAL
+Quote ID:
+Date issued:
+Expiry date:
+Contracting party / sender:
+Customer legal or trading name:
+Customer contact:
+
+Approved service and offer:
+Deliverables and file formats:
+Included revision: one consolidated batch of changes within the approved brief.
+Excluded work:
+Maximum time budget:
+Turnaround estimate:
+Customer feedback deadline:
+Price:
+VAT treatment: TO BE CONFIRMED BY OWNER / ADVISER
+Payment method and timing: TO BE APPROVED BY OWNER
+Cancellation and refund treatment: TO BE APPROVED BY OWNER / ADVISER
+Artwork usage rights:
+Editable source files: included / excluded / separate approval required
+Third-party assets and licence limits:
+Customer data and image permissions required:
+
+Customer acceptance: NOT VALID UNTIL OWNER APPROVES THE FINAL VERSION
+Owner approval:
+Date:
+
+No agent may sign this quotation, accept payment, vary its terms, or make a legal commitment.
+```
+
+## 16. Customer intake template
+
+Store completed intake records only in a private Owner-controlled system. Do not put customer personal information, payment records, private images, or confidential instructions in GitHub or an unapproved AI tool.
+
+```text
+CUSTOMER INTAKE — DRAFT FOR OWNER REVIEW
+Job ID:
+Quote ID:
+Customer legal or trading name:
+Approved customer contact:
+Business name and spelling:
+Approved offer / menu item:
+Exact price, date, hours, deadline, and availability:
+Collection / delivery wording:
+Approved order channel and location wording:
+Required headline and call to action:
+Approved logo and image files:
+Image / logo permission confirmed by:
+Third-party asset or licence notes:
+Allergen, portion, or required disclaimer information:
+Requested format(s):
+Requested changes within the approved brief:
+Customer feedback deadline:
+Data-minimisation check completed:
+Owner approval to begin:
+Date:
+```
+
+## 17. Payment verification procedure
+
+Only the Owner or an Owner-authorised adult may handle payment verification. Agents must not receive, move, or accept funds.
+
+1. Check that the written quote and payment arrangement were approved by the Owner.
+2. Verify the payment against the approved receiving account or provider record, not only a customer screenshot or message.
+3. Confirm that the transaction is cleared, the amount and currency match the approved quote, and any fees are recorded privately.
+4. Record the payment reference, date, amount, fee, payer/job ID, verifier, and status in the private Owner-controlled record. Do not store bank details or payment screenshots in GitHub.
+5. If the payment is pending, reversed, disputed, duplicated, misdirected, or inconsistent, stop work and escalate to the Owner. Do not deliver final files or promise a refund.
+6. Reconcile the actual amount received against the quote and update the effective hourly-return calculation.
+
+## 18. Responsibility matrix
+
+| Activity | Owner / trusted adult where required | Customer | Manus / ChatGPT |
+|---|---|---|---|
+| Scope, pricing, quotation, and legal review | Approves and remains responsible | Reviews factual fit | Drafts only; no authority to commit |
+| Consent and outreach | Approves process, channel, and recipient | Gives or declines consent | No contact or consent request |
+| Business information and customer materials | Confirms permissions and storage | Supplies accurate information and rights | Uses only approved inputs |
+| Design and testing | Reviews drafts and exceedances | Provides consolidated feedback | Produces draft and checks quality |
+| Payment and receipt verification | Handles or appoints an appropriate adult | Pays only under approved arrangement | Never accepts or moves funds |
+| Delivery, publication, and portfolio use | Gives explicit approval | Approves its own materials | Does not publish or promise use |
+| POPIA, privacy, complaints, and breaches | Controls response and obtains advice | Makes lawful requests and reports concerns | Escalates immediately; does not decide |
+| Contracts and legal commitments | Owner or authorised adult/party after review | Signs only if authorised | Cannot sign or make commitments |
+
+## 19. Customer materials, AI tools, and incident response
+
+The customer remains responsible for the accuracy and lawful supply of its business name, menu, prices, logos, photographs, personal information, and other materials. The Owner must obtain permission and keep the permission record privately. Do not imply that SYNTRIX has verified a customer's ownership or regulatory compliance.
+
+Do not upload customer contact details, payment information, private images, confidential instructions, identity documents, or unpublished business data to an AI tool unless the Owner has approved the tool, its terms, its data handling, and the specific use. Prefer manual or local handling for sensitive material. Review AI-assisted copy and imagery for factual errors, privacy leakage, unsafe claims, similarity, and licence restrictions before use. AI output is not automatically original, cleared, or fit for commercial use.
+
+If a suspected loss, unauthorised disclosure, wrong recipient, compromised account, rights complaint, or payment-data incident occurs, stop processing and external sharing, preserve only the minimum evidence privately, notify the Owner immediately, and obtain appropriate South African privacy, legal, platform, or payment advice. Do not investigate, notify a customer, promise a remedy, or make a breach-reporting decision without Owner and professional direction.
+
+## 20. Practical route to professional review without assuming funding
+
+Before commercial activity, the Owner or trusted adult should first request a referral through **Seda / the Department of Small Business Development**. Seda is described by DSBD as providing non-financial business-development and support services for small enterprises; this is a possible advisory or referral route, not a guarantee of free legal advice. Ask specifically whether an eligible service or referral exists for a quotation, customer terms, POPIA, consumer, tax, or payment question. Do not submit private customer data to a public enquiry.
+
+If the Owner qualifies, contact an official **university law clinic** and ask about intake, eligibility, scope, and whether a supervising attorney can review the draft. Examples include the UCT Law Clinic, which states that it provides legal assistance to qualifying persons subject to its eligibility rules and discretion, and other university clinics listed through their official websites. A clinic may decline commercial, tax, or specialised matters; no advice is assumed until accepted.
+
+If those routes cannot assist, the Owner should ask the trusted adult, school/community support, or an official professional body for a referral to a South African attorney, tax adviser, privacy adviser, or consumer-law adviser. Do not pay for a consultation, sign up for a service, or share sensitive information without explicit Owner approval. These routes are options for seeking review, not evidence that the documents are legally compliant.
+
+## 21. Legal and operational references
+
+The Consumer Protection Act and Electronic Communications and Transactions Act should be reviewed for customer information, agreements, electronic transactions, and consumer obligations; the official government pages describe their purposes but do not replace professional advice. POPIA and the Information Regulator's direct-marketing guidance remain relevant to personal information and consent.
+
+[2]: https://www.gov.za/documents/consumer-protection-act "South African Government: Consumer Protection Act 68 of 2008"
+[3]: https://www.gov.za/documents/electronic-communications-and-transactions-act "South African Government: Electronic Communications and Transactions Act 25 of 2002"
+[4]: https://www.dsbd.gov.za/wp-content/uploads/2026/10/DSBD-Annual-Report-2022-23_0.pdf.pdf "Department of Small Business Development Annual Report: Seda support mandate"
+[5]: https://law.uct.ac.za/law-clinic/about-us "University of Cape Town Law Clinic: Services and eligibility"

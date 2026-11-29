@@ -191,3 +191,82 @@ Notes:
 ## Reference
 
 [1]: https://inforegulator.org.za/wp-content/uploads/2020/07/GUIDANCE-NOTE-ON-DIRECT-MARKETING-IN-TERMS-OF-THE-PROTECTION-OF-PERSONAL-INFORMATION-ACT-4-OF-2013-POPIA.pdf "Information Regulator Guidance Note on Direct Marketing under POPIA"
+
+## 12. Post-consent response template
+
+This response may be considered only after clear channel-specific consent is recorded privately and the Owner approves the exact use. It is not permission to quote, accept payment, or start work.
+
+```text
+POST-CONSENT RESPONSE — DRAFT FOR OWNER APPROVAL
+
+Hello [NAME / BUSINESS TEAM],
+
+Thank you. We recorded your consent on [DATE AND TIME] to receive information about promotional design services for local food businesses through [EXACT CHANNEL]. You may withdraw that consent or ask us to stop at any time by replying STOP or contacting [STOP-CONTACT ADDRESS / CHANNEL].
+
+If you would like to ask about the service, please send:
+- the type of offer or menu item;
+- the preferred format;
+- the date or deadline; and
+- the best approved contact channel.
+
+We will first confirm the scope and send a quotation for Owner approval. No work, payment, publication, or commitment starts until the quotation, intake information, payment arrangement, and any required customer approvals are confirmed.
+
+Regards,
+[SENDER NAME]
+[LEGAL OR TRADING NAME]
+[RESPONSIBLE PARTY, IF DIFFERENT]
+[STOP-CONTACT ADDRESS / CHANNEL]
+```
+
+The Owner must check the suppression register before sending this response. If the consent record is missing, unclear, withdrawn, channel-mismatched, or outside the approved service category, do not send it.
+
+## 13. Contracting parties and responsibility boundaries
+
+The contracting party must be the Owner, an authorised adult, or an appropriately established and reviewed business entity. AI agents are not contracting parties and cannot sign, accept terms, accept payments, vary a quotation, promise a result, or make a legal commitment.
+
+The Owner or authorised adult is responsible for approving the scope, quote, customer communications, payment arrangement, data handling, rights position, legal review, and delivery. The customer is responsible for accurate instructions, lawful use of its materials, permissions, and its own business, tax, consumer, and regulatory obligations. Manus and ChatGPT may draft, research, implement, test, and flag risks only.
+
+## 14. Customer-data protection, AI restrictions, and breach response
+
+Use data minimisation: collect only what is needed for the approved consent, quotation, intake, delivery, payment reconciliation, complaint handling, or deletion process. Keep prospect and customer data in an Owner-controlled private system with access limited to authorised people. Do not put names, phone numbers, email addresses, consent evidence, payment records, identity documents, private images, or confidential customer instructions in GitHub.
+
+Do not upload customer or prospect data to an AI tool unless the Owner has approved the tool, its current terms and data handling, and the specific purpose. Never upload payment credentials, identity documents, private contact lists, or confidential customer material to an unapproved AI service. Prefer placeholders or manual/local handling. Review any AI-assisted copy or image for personal-data leakage, factual errors, unsafe claims, similarity, and licence restrictions; AI output is not automatically original or legally cleared.
+
+If a suspected disclosure, wrong recipient, account compromise, lost device, rights complaint, or payment-data incident occurs, stop external sharing and processing, notify the Owner immediately, preserve only minimum relevant evidence in the private system, and seek appropriate South African privacy, legal, platform, or payment advice. Do not notify a customer, regulator, platform, or payment provider, promise a remedy, or decide that an incident is legally reportable without Owner and professional direction.
+
+## 15. Retention, deletion, and suppression controls
+
+The private register must have an Owner-approved retention review date and deletion date. Keep consent evidence and contact details only while needed to administer consent, respond to an enquiry, complete an approved job, handle a complaint, or demonstrate compliance. Review active records at least every six months.
+
+When the purpose ends, consent is withdrawn, a deletion request is received, or the Owner determines the data is no longer necessary, delete the contact and job details subject to any professionally approved legal-retention requirement. Keep only a minimal suppression record for as long as needed to prevent accidental recontact, restrict access, and delete it when no longer necessary. Record the action privately.
+
+## 16. Commercial and legal review routes
+
+The Owner and trusted adult should seek a no-cost or low-cost first referral before commercial activity:
+
+- Contact an official **Seda / Department of Small Business Development** channel and ask for business-development support or a referral for quotation, contracting, POPIA, consumer, tax, and payment questions. Seda's support mandate does not guarantee free legal advice; confirm eligibility, scope, confidentiality, and referral terms before sharing information.
+- Contact an official **university law clinic** and ask about eligibility, intake, and whether a supervising attorney can review a simple quotation or customer-process draft. UCT Law Clinic states that it assists qualifying persons subject to its means test, guidelines, and clinic discretion. Other clinics may have different eligibility and matter limits.
+- If a clinic or Seda cannot assist, ask a trusted adult or official professional body for a referral to a South African attorney, tax adviser, privacy adviser, or consumer-law adviser. No consultation, paid service, or information disclosure may proceed without Owner approval.
+
+These routes are possible ways to seek review without assuming funds exist. They do not establish legal compliance, and the Owner must confirm the final advice in writing before using the documents externally.
+
+## 17. Final no-activity status
+
+- **Prospect records:** No live record created in GitHub; any future register must be private and Owner-approved.
+- **Consent requests:** Not sent.
+- **Post-consent responses:** Not sent.
+- **Quotes:** Not issued.
+- **Intake:** Not started.
+- **Payments:** None accepted or verified.
+- **Publication:** None.
+- **Contracts or commitments:** None.
+- **Owner approval:** Still required for every external or commercial step.
+
+**Current status remains:** `REVIEW`.
+
+## Additional references
+
+[2]: https://www.gov.za/documents/consumer-protection-act "South African Government: Consumer Protection Act 68 of 2008"
+[3]: https://www.gov.za/documents/electronic-communications-and-transactions-act "South African Government: Electronic Communications and Transactions Act 25 of 2002"
+[4]: https://www.dsbd.gov.za/wp-content/uploads/2026/10/DSBD-Annual-Report-2022-23_0.pdf.pdf "Department of Small Business Development Annual Report: Seda support mandate"
+[5]: https://law.uct.ac.za/law-clinic/about-us "University of Cape Town Law Clinic: Services and eligibility"
