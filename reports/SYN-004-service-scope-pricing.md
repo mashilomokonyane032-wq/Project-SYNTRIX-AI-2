@@ -1,109 +1,111 @@
-# SYN-004 — Service Scope, Quality Checklist, and Draft Pricing
+# SYN-004 — Revised Service Scope, Pricing, and Pilot Economics
 
-**Status:** REVIEW — draft for Owner approval  
-**Selected niche:** Neighborhood food, takeaway, and home-based food sellers  
-**Prepared for:** SYNTRIX AI  
+**Status:** REVIEW — Owner approval required
+**Niche:** Local food businesses
+**Prepared for:** SYNTRIX AI
 **Date:** 2026-11-29
 
-This document defines a small, zero-cost-first promotional-asset service for review. It is not a client offer, contract, quote, or commitment. No business has been contacted.
+This document defines a small, zero-cost-first promotional-design pilot for review. It is not an approved public offer, contract, quote, or commitment. No business has been contacted.
 
-## Proposed service
+## 1. Service
 
-**Working name:** Local Food Promo Starter Pack
+The proposed test is a simple promotional-design service for local food businesses.
 
-SYNTRIX prepares a small set of clear promotional assets from owner-supplied business information. The first pilot is intentionally narrow: one offer, one short copy set, and two reusable formats.
-
-### Core deliverables
+### Starter Pack
 
 For one approved offer, provide:
 
-1. One square social/WhatsApp graphic, approximately 1080 × 1080.
-2. One portrait flyer or social graphic, approximately 1080 × 1350.
-3. Editable promotional copy for the headline, supporting details, and call to action.
-4. One consolidated revision round after the Owner/client reviews the draft.
-5. A final accuracy check against the approved business information.
+- One square promotional graphic.
+- One portrait promotional graphic.
+- Editable promotional copy.
+- One consolidated revision.
+- Final accuracy and mobile-readability checks.
 
-The final files are drafts for review until the Owner authorizes delivery or publication. The service does not promise customer reach, sales, bookings, or any other business result.
+The service does not guarantee sales, reach, bookings, engagement, or any other business result.
 
-## Intake requirements
+## 2. Draft pilot pricing
 
-Before production, the business owner must provide or approve:
+These are unvalidated test-price ranges, not approved public prices:
 
-- Correct business name and logo, if applicable.
-- Exact offer or menu item names.
-- Price, date, operating hours, order deadline, and availability.
-- Collection or delivery wording and service area, if relevant.
-- Approved contact or order channel.
-- Location wording, if it will appear in the asset.
-- Owner-supplied images or confirmation that a permitted alternative may be used.
-- Any allergen, portion, or product wording that must be shown.
+| Service | Proposed test range |
+|---|---:|
+| One graphic | R120–R180 |
+| Two-graphic Starter Pack | R250–R350 |
+| Additional graphic | R80–R120 |
+| Extra revision | R50–R80 |
+| Copy only | R60–R100 |
 
-If any required information is missing, the draft uses a visible placeholder or pauses for clarification. It must not be guessed.
+The Owner must approve the final prices before they are shown to any customer or prospect. No payment, deposit, expense, subscription, or paid tool is requested or accepted under this review draft.
 
-## Exclusions
+The ranges are intentionally provisional. They should be evaluated against actual time spent and pilot results rather than treated as evidence of profitability.
 
-The starter pack does not include:
+## 3. Profitability tracking
 
-- Paid advertising, ad-account management, boosting, or media spend.
-- Printing, delivery, photography, video production, or on-site visits.
-- Logo design, full brand identity, website development, or menu engineering.
-- Claims about freshness, health, popularity, customer satisfaction, rankings, or results without evidence.
-- Customer testimonials, before-and-after claims, or customer images without permission.
-- Legal, tax, food-safety, licensing, or regulatory advice.
-- Unlimited revisions, rush delivery, or ongoing social-media management.
-- Publishing, outreach, or contacting prospects without separate Owner approval.
+For every approved pilot, track the following privately in an Owner-controlled sheet:
 
-## Draft pricing for review
+- Total hours spent.
+- Design time.
+- Communication time.
+- Revision time.
+- Direct costs and payment fees.
+- Amount actually received.
+- Effective hourly return.
 
-These amounts are internal draft options, not approved prices and not a client commitment. They assume free tools, owner-supplied information, one offer, and one revision round.
+Calculate effective hourly return as:
 
-- **Single asset:** draft R200.
-- **Starter pack:** two coordinated assets plus editable copy and one revision round, draft R350.
-- **Additional coordinated asset:** draft R150.
-- **Additional revision round:** draft R100.
-- **Copy-only preparation:** draft R100.
+```text
+(money received − direct costs) ÷ hours worked
+```
 
-The Owner should approve or change the amounts before any price is shown to a prospect. No payment, deposit, subscription, paid software, or expense is requested or accepted under this draft.
+Do not assume that the service is profitable until real pilot data supports that conclusion. Customer and job records must remain in a private Owner-controlled sheet and must not be stored in the public GitHub repository.
 
-## Draft turnaround and workflow
+## 4. Free-tool limitations
 
-The draft turnaround is **two to three working days after all required information and approved images are received**. This is an internal planning estimate, not a promise to a client.
+Start with free tools. Canva Free may support basic manual design, but some templates, assets, exports, and AI features may require payment. No AI feature should be assumed to be free without checking its current access conditions.
 
-1. Owner approves the niche, scope, draft prices, and prospect criteria.
-2. A prospect or client supplies the required information through an approved channel.
-3. SYNTRIX prepares copy and a first draft.
-4. Owner reviews factual details and decides whether any client-facing delivery is permitted.
-5. One revision round is completed if approved.
-6. The final draft is stored and shared only through an Owner-approved method.
-7. Publication or outreach occurs only after explicit approval.
+Do not buy credits, subscriptions, upgrades, or other paid services. If a free feature is unavailable, use a manual alternative or stop and request Owner guidance.
 
-## Quality checklist
+Payment methods must be checked for availability, fees, and age requirements. Do not bypass platform restrictions or accept funds without an appropriate approved arrangement.
 
-Before marking an asset ready for Owner review, verify:
+## 5. Required workflow
 
-- Business name, spelling, and logo are correct.
-- Offer wording matches the source information.
-- Price, dates, times, deadline, location, and contact details match the approved details.
-- Collection and delivery wording is accurate.
-- Portion and inclusion wording is supported by the owner.
-- Allergens or required disclaimers supplied by the owner are not omitted.
-- Text is legible at the intended mobile viewing size.
-- The call to action is clear and points to the approved channel.
-- Images are owner-supplied or permitted for use.
-- The draft contains no invented testimonial, customer count, result, ranking, or unsupported claim.
-- `SAMPLE ONLY` remains visible on concepts that are not yet approved for a real business.
-- No post has been published and no prospect has been contacted without approval.
+1. The Owner approves the service and pilot prices.
+2. Obtain business-approved information and images.
+3. Prepare the design and copy.
+4. Check all factual details.
+5. Obtain Owner review.
+6. Complete the approved revision.
+7. Record time and costs privately.
+8. Share or publish only with explicit approval.
 
-## Owner approval checkpoint
+The planning estimate is two to three working days after all required information and approved images are received. This is not a client promise until separately approved.
+
+## 6. Quality checklist and exclusions
+
+Before an asset is ready for Owner review, verify the business name, prices, dates, operating hours, offer wording, contact details, image permissions, and mobile readability. Any missing detail must remain a visible placeholder or be clarified; it must not be guessed.
+
+The service excludes paid advertising, printing, photography, websites, branding, unlimited revisions, unsupported claims, guaranteed results, and any other work not explicitly approved in the scope.
+
+Do not use customer testimonials, before-and-after claims, customer images, health claims, freshness claims, rankings, or performance claims without appropriate evidence and permission.
+
+No publishing, spending, external contact, payment handling, or client commitment may occur without separate Owner approval.
+
+## 7. Owner approval gates
 
 Before SYNTRIX uses this service with any business, the Owner must approve in writing:
 
-- The selected service scope and exclusions.
-- The draft prices or any revised prices.
-- The turnaround estimate and revision limit.
-- The prospect criteria and recipient list.
-- The exact outreach wording and channel.
-- Any business-specific offer, images, price, and contact details.
-- Whether the draft may be delivered, published, or used in a portfolio.
+- The service scope and exclusions.
+- The final pilot price or price range.
+- The revision limit and turnaround estimate.
+- The prospect criteria and recipient list, if outreach is later considered.
+- The exact outreach wording and channel, if outreach is later considered.
+- Any business-specific offer, image, price, contact detail, and publication decision.
+- The payment method and any applicable fees or age requirements.
 
-Until those approvals are recorded, this report remains a planning document only.
+Until these approvals are recorded, this report remains a planning document only.
+
+## 8. Definition of done
+
+SYN-004 is ready for review when the scope, exclusions, draft pricing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
+
+**Current status remains:** `REVIEW`.
