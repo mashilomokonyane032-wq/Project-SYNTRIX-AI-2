@@ -5,15 +5,13 @@
 **Prepared for:** SYNTRIX AI
 **Date:** 2026-11-29
 
-This document defines a small, zero-cost-first promotional-design pilot for review. It is not an approved public offer, contract, quote, or commitment. No business has been contacted.
+This document defines a small, zero-cost-first promotional-design pilot for review. It is not an approved public offer, contract, quote, or commitment. No business has been contacted, no payment has been accepted, and no work has been commissioned.
 
-## 1. Service
+## 1. Service and Starter Pack
 
 The proposed test is a simple promotional-design service for local food businesses.
 
-### Starter Pack
-
-For one approved offer, provide:
+For one approved offer, the Starter Pack provides:
 
 - One square promotional graphic.
 - One portrait promotional graphic.
@@ -23,30 +21,57 @@ For one approved offer, provide:
 
 The service does not guarantee sales, reach, bookings, engagement, or any other business result.
 
-## 2. Draft pilot pricing
+## 2. Draft pilot pricing and maximum time budgets
 
-These are unvalidated test-price ranges, not approved public prices:
+These are unvalidated test-price ranges, not approved public prices. They remain provisional until the Owner approves a final price or pricing rule.
 
-| Service | Proposed test range |
-|---|---:|
-| One graphic | R120–R180 |
-| Two-graphic Starter Pack | R250–R350 |
-| Additional graphic | R80–R120 |
-| Extra revision | R50–R80 |
-| Copy only | R60–R100 |
+| Service | Proposed test range | Maximum planned total time* |
+|---|---:|---:|
+| One graphic | R120–R180 | 60 minutes |
+| Two-graphic Starter Pack | R250–R350 | 120 minutes |
+| Additional graphic | R80–R120 | 45 minutes |
+| Extra revision | R50–R80 | 30 minutes |
+| Copy only | R60–R100 | 30 minutes |
 
-The Owner must approve the final prices before they are shown to any customer or prospect. No payment, deposit, expense, subscription, or paid tool is requested or accepted under this review draft.
+\*The time budget includes intake clarification, communication, drafting, design, revision, export, and quality checks for that line item. It is an internal pilot-control limit, not a promise that every job will be completed within that time.
 
-The ranges are intentionally provisional. They should be evaluated against actual time spent and pilot results rather than treated as evidence of profitability.
+If work is likely to exceed a time budget, pause before continuing and obtain Owner review. The Owner must decide whether to reduce scope, approve additional time, revise the price, or stop the work. No automatic price increase, extra charge, or client commitment is permitted.
 
-## 3. Profitability tracking
+Track actual time against the relevant budget. The Owner may change these budgets after reviewing pilot data.
 
-For every approved pilot, track the following privately in an Owner-controlled sheet:
+## 3. Deliverable formats and source-file ownership
+
+The standard pilot delivery is digital and includes:
+
+- A final PNG or JPG square graphic suitable for mobile sharing.
+- A final PNG or JPG portrait graphic suitable for mobile sharing or digital flyer use.
+- The editable promotional copy in a plain-text or Markdown document.
+
+Editable design source files are **not included by default**. Transfer of a Canva, vector, layered, or other working source file requires separate written Owner approval and a written agreement about the file format, handover, and any applicable price.
+
+The working source file remains in the controlled production workspace unless a transfer is approved. Third-party fonts, templates, stock images, icons, and other assets may only be included or transferred where their licence permits that use. Keep proof of licence or owner permission for every non-original asset.
+
+## 4. Payment, VAT, cancellation, and refund terms for approval
+
+No payment is requested, accepted, or processed under this review draft. Agents must not accept funds or make payment commitments.
+
+**Draft payment rule for Owner approval:** before any paid pilot starts, the Owner must approve a written quote or scope, the final price, the payment method, timing, deliverables, revision limit, and cancellation/refund terms. No agent may negotiate or accept a variation. Final files may only be released according to the Owner-approved arrangement.
+
+**VAT:** the displayed ranges do not state a VAT treatment. The Owner must confirm with an appropriate South African tax adviser or SARS guidance whether VAT registration and VAT-inclusive or VAT-exclusive pricing applies. Do not add VAT, claim VAT treatment, or issue a tax invoice without that confirmation.
+
+**Draft cancellation rule:** if an approved paid job is cancelled before production begins, the Owner may approve cancellation without a charge. If production has started, any credit, partial refund, or cancellation amount must be decided in the written quote and by the Owner. No automatic refund promise is made here, and any applicable consumer or contract-law requirements require appropriate South African review.
+
+**Draft refund rule:** refunds or credits are not automatic. The Owner must approve them case by case under the written arrangement and applicable law. No agent may promise a refund, replacement, or payment reversal.
+
+These are proposed internal controls, not legal advice or a substitute for a reviewed customer agreement.
+
+## 5. Profitability tracking and private records
+
+For every approved pilot, track privately in an Owner-controlled sheet:
 
 - Total hours spent.
-- Design time.
-- Communication time.
-- Revision time.
+- Design, communication, and revision time.
+- Actual time against the relevant maximum budget.
 - Direct costs and payment fees.
 - Amount actually received.
 - Effective hourly return.
@@ -57,55 +82,56 @@ Calculate effective hourly return as:
 (money received − direct costs) ÷ hours worked
 ```
 
-Do not assume that the service is profitable until real pilot data supports that conclusion. Customer and job records must remain in a private Owner-controlled sheet and must not be stored in the public GitHub repository.
+Do not assume that the service is profitable until real pilot data supports that conclusion. Customer and job records must not be stored in this public GitHub repository.
 
-## 4. Free-tool limitations
+## 6. Free-tool and asset-licensing controls
 
-Start with free tools. Canva Free may support basic manual design, but some templates, assets, exports, and AI features may require payment. No AI feature should be assumed to be free without checking its current access conditions.
+Start with free tools. Canva Free or another free tool may have paid templates, assets, exports, fonts, or AI features. Do not assume a feature is free without checking its current access and licence conditions.
 
-Do not buy credits, subscriptions, upgrades, or other paid services. If a free feature is unavailable, use a manual alternative or stop and request Owner guidance.
+Do not buy credits, subscriptions, upgrades, or paid services. If a free feature is unavailable, use a manual alternative or stop for Owner guidance.
 
-Payment methods must be checked for availability, fees, and age requirements. Do not bypass platform restrictions or accept funds without an appropriate approved arrangement.
+Use owner-supplied images only with owner permission. Use third-party assets only where their licence permits the intended commercial or promotional use, and retain the licence record privately. Do not use scraped, unlicensed, or unclear-rights material.
 
-## 5. Required workflow
+## 7. Required workflow
 
-1. The Owner approves the service and pilot prices.
-2. Obtain business-approved information and images.
-3. Prepare the design and copy.
-4. Check all factual details.
-5. Obtain Owner review.
-6. Complete the approved revision.
-7. Record time and costs privately.
-8. Share or publish only with explicit approval.
+1. The Owner approves the service, provisional pilot prices, time budgets, and approval gates.
+2. Obtain business-approved information, images, and permissions.
+3. Prepare the design and copy within the approved scope and time budget.
+4. Check all factual details, formats, permissions, and mobile readability.
+5. If a time budget may be exceeded, pause and obtain Owner review.
+6. Obtain Owner review of the draft.
+7. Complete the one approved revision, if applicable.
+8. Record time and costs privately.
+9. Share or publish only with explicit approval and under the approved arrangement.
 
 The planning estimate is two to three working days after all required information and approved images are received. This is not a client promise until separately approved.
 
-## 6. Quality checklist and exclusions
+## 8. Quality checklist and exclusions
 
-Before an asset is ready for Owner review, verify the business name, prices, dates, operating hours, offer wording, contact details, image permissions, and mobile readability. Any missing detail must remain a visible placeholder or be clarified; it must not be guessed.
+Before an asset is ready for Owner review, verify the business name, prices, dates, operating hours, offer wording, contact details, image permissions, licences, file formats, source-file treatment, and mobile readability. Any missing detail must remain a visible placeholder or be clarified; it must not be guessed.
 
-The service excludes paid advertising, printing, photography, websites, branding, unlimited revisions, unsupported claims, guaranteed results, and any other work not explicitly approved in the scope.
+The service excludes paid advertising, printing, photography, websites, branding, unlimited revisions, unsupported claims, guaranteed results, legal/tax advice, and any work not explicitly approved in the scope.
 
 Do not use customer testimonials, before-and-after claims, customer images, health claims, freshness claims, rankings, or performance claims without appropriate evidence and permission.
 
 No publishing, spending, external contact, payment handling, or client commitment may occur without separate Owner approval.
 
-## 7. Owner approval gates
+## 9. Owner approval gates and legal uncertainty
 
 Before SYNTRIX uses this service with any business, the Owner must approve in writing:
 
-- The service scope and exclusions.
-- The final pilot price or price range.
+- The service scope, formats, exclusions, and source-file treatment.
+- The final pilot price or pricing rule and maximum time budgets.
 - The revision limit and turnaround estimate.
+- The payment method, VAT treatment, cancellation/refund terms, and any customer-facing wording.
 - The prospect criteria and recipient list, if outreach is later considered.
-- The exact outreach wording and channel, if outreach is later considered.
-- Any business-specific offer, image, price, contact detail, and publication decision.
-- The payment method and any applicable fees or age requirements.
+- The exact consent request or outreach wording and channel, if outreach is later considered.
+- Any business-specific offer, image, price, contact detail, licence, and publication decision.
 
-Until these approvals are recorded, this report remains a planning document only.
+The pricing, VAT, payment, refund, licensing, consumer-law, and data-protection provisions require appropriate South African professional review before being used as customer-facing terms. This report is an internal planning document, not legal, tax, or financial advice.
 
-## 8. Definition of done
+## 10. Definition of done
 
-SYN-004 is ready for review when the scope, exclusions, draft pricing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
+SYN-004 is ready for review when the scope, exclusions, provisional pricing, maximum time budgets, exceedance review, deliverable formats, source-file ownership, payment/VAT/cancellation/refund controls, asset licensing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
 
 **Current status remains:** `REVIEW`.

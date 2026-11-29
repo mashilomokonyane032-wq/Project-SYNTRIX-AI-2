@@ -1,133 +1,183 @@
-# SYN-005 — Owner Approval Pack for Prospect Outreach
+# SYN-005 — Owner Approval Pack for Consent-First Outreach
 
-**Status:** REVIEW — draft for Owner approval  
-**Selected niche:** Neighborhood food, takeaway, and home-based food sellers  
-**Prepared for:** SYNTRIX AI  
+**Status:** REVIEW — draft for Owner and South African compliance review
+**Selected niche:** Neighborhood food, takeaway, and home-based food sellers
+**Prepared for:** SYNTRIX AI
 **Date:** 2026-11-29
 
-This pack is a draft for Owner review. It does not authorize outreach. No prospect has been contacted, no message has been sent, and no content has been published.
+This pack is a draft for review. It does not authorize outreach. No prospect has been contacted, no message has been sent, no content has been published, and no personal-data register has been created in GitHub.
 
-## Purpose
+## 1. Purpose and legal-review boundary
 
-Request Owner approval for a small, respectful test of the Local Food Promo Starter Pack described in `reports/SYN-004-service-scope-pricing.md`. The proposed test would use a limited number of suitable local businesses and a short, transparent message. The Owner decides whether any outreach occurs.
+The purpose is to prepare a small, respectful test of the Local Food Promo Starter Pack described in `reports/SYN-004-service-scope-pricing.md`. The first-contact process is redesigned as a **one-time consent request**, not as a promotional pitch or sample delivery.
 
-## Alignment with the latest Owner feedback
+The Information Regulator's POPIA guidance states that unsolicited electronic communication includes channels such as telephone, email, SMS, and direct messaging on platforms such as Instagram or LinkedIn. For a non-customer, the first communication must request consent, and the sender must be able to prove consent. The guidance also addresses written consent, the specified communication method, sender identity, and a route to stop further communications. See the reference at the end of this report.
 
-This pack now reflects the revised SYN-004 pilot economics and safeguards. The unvalidated test-price ranges are one graphic at **R120–R180**, a two-graphic Starter Pack at **R250–R350**, an additional graphic at **R80–R120**, an extra revision at **R50–R80**, and copy only at **R60–R100**. These are not approved public prices and must not be shown to a prospect until the Owner approves a final price or pricing rule.
+This is an operational draft, not legal advice. A South African privacy or compliance professional must review the final consent wording, channel, recordkeeping, retention period, responsible-party role, and any CPA or platform requirements before outreach is approved.
 
-If a pilot is approved, time spent, design time, communication time, revision time, direct costs, payment fees, money actually received, and effective hourly return must be tracked privately in an Owner-controlled sheet. Customer and job records must not be stored in this public GitHub repository, and profitability must not be assumed before real pilot data supports it.
+Publicly visible contact details do **not** equal consent. Do not scrape private data, infer consent from a public page, or treat silence, a follow, or a publicly listed number as permission to receive marketing.
 
-The proposed work must start with free tools. No credits, subscriptions, upgrades, or paid features may be purchased. If a free feature is unavailable, use a manual alternative or stop for Owner guidance. Any payment method must be checked for availability, fees, and age requirements; no platform restriction may be bypassed and no funds may be accepted without an appropriate approved arrangement.
+## 2. Preconditions before any contact
 
-## Proposed prospect criteria
+No first contact may occur until the Owner has approved in writing:
 
-A prospect should meet most of the following criteria:
+- The responsible party and sender identity.
+- The exact service category: promotional design services for local food businesses.
+- The exact communication channel and the one-time consent-request wording.
+- The approved recipient and the lawful source of the contact detail.
+- The private consent and suppression register location and access controls.
+- The retention and deletion rule.
+- The stop-contact and complaint process.
+- The applicable South African POPIA, CPA, platform, age, and privacy requirements after appropriate review.
+
+The Owner must also approve the final SYN-004 scope, provisional price rule, time budgets, payment arrangement, and any sample or attachment. No price or promotional sample is included in the first consent request unless a compliance reviewer approves that treatment.
+
+## 3. Sender and message specification
+
+The final message must identify:
+
+- The legal or trading name of the sender.
+- The person or organisation on whose behalf the message is sent.
+- The service category being proposed: promotional design services for local food businesses.
+- The exact channel being used.
+- A clear method to decline or stop contact.
+- A contact address or other approved contact detail for the stop request.
+
+The sender must use only a channel approved for the consent request. Consent, if given, must be recorded against that channel and must not automatically be treated as consent for a different channel.
+
+## 4. Draft one-time consent request
+
+This wording is a compliance-review draft and must not be sent as written until reviewed against the applicable POPIA consent form or substantially similar requirements.
+
+```text
+Subject: One-time consent request — local food promotional design services
+
+Hello [NAME / BUSINESS TEAM],
+
+I am [SENDER NAME] from [LEGAL OR TRADING NAME]. I am contacting you on behalf of [RESPONSIBLE PARTY] using [EXACT CHANNEL].
+
+May we send you direct marketing about promotional design services for local food businesses through [EXACT CHANNEL]? This is a one-time request for your consent. Your public contact details are not being treated as consent.
+
+Please reply:
+CONSENT — if you agree to receive this type of marketing through [EXACT CHANNEL]; or
+NO / STOP — if you do not agree or do not want further contact.
+
+We will record your response. You may withdraw consent or request that contact stops at any time by replying STOP or contacting [STOP-CONTACT ADDRESS / CHANNEL]. If you do not provide clear consent, we will not send marketing messages.
+
+Regards,
+[SENDER NAME]
+[LEGAL OR TRADING NAME]
+[RESPONSIBLE PARTY, IF DIFFERENT]
+[STOP-CONTACT ADDRESS / CHANNEL]
+```
+
+The exact wording, response mechanism, sender identity, service description, channel, and stop-contact detail must be reviewed before use. Do not send the sample design, price, offer, attachment, link, or sales pitch in the first consent request unless the compliance reviewer expressly approves it.
+
+## 5. Consent-record process
+
+If the Owner approves the process and a person gives clear consent, record the evidence privately before sending any marketing message. A consent response must be specific to the service category and channel approved by the person.
+
+The private register should contain only the minimum information needed to prove and administer consent:
+
+```text
+Internal prospect ID:
+Business name:
+Contact identifier:
+Lawful source and source-check date:
+Sender / responsible party:
+Service category:
+Consent-request wording version:
+Channel used for request:
+Date and time sent:
+Response received and exact wording:
+Consent status: CONSENT / DECLINED / NO CLEAR CONSENT / WITHDRAWN
+Approved channel for later marketing:
+Withdrawal or stop date:
+Suppression status:
+Retention review date:
+Deletion date:
+Owner / reviewer:
+```
+
+Store the register only in a private, Owner-controlled system with access limited to authorised people. Do not place names, contact details, consent responses, or suppression records in this public GitHub repository. Do not create a live register until the Owner approves the storage system and compliance reviewer approves the fields.
+
+## 6. Decline, silence, withdrawal, and stop-contact procedure
+
+- If the recipient replies `NO`, `STOP`, declines, objects, or asks not to be contacted, record the minimum suppression entry privately and do not send further marketing.
+- If the reply is ambiguous, treat it as **NO CLEAR CONSENT** and do not send marketing.
+- If there is no reply, treat it as **NO CLEAR CONSENT**. Do not send a reminder or second consent request.
+- If consent is later withdrawn, stop marketing through every channel covered by the withdrawal and update the private suppression register promptly.
+- Before any later message, check the suppression register and confirm valid consent for the exact channel and service category.
+- If a complaint, data-access request, deletion request, or legal question is received, stop activity and escalate it to the Owner and appropriate South African privacy/compliance adviser.
+
+The optional follow-up in the earlier draft is removed from the operational process. No follow-up should be sent after a consent request unless a compliance reviewer and the Owner approve a lawful, channel-specific process.
+
+## 7. Private retention and deletion rules
+
+No retention period should be represented as legally sufficient without South African privacy review. The proposed internal rule for approval is:
+
+- Keep consent evidence only while it is needed to administer the consent, honour a withdrawal, handle a complaint, or demonstrate compliance.
+- Review active consent and contact records at least every six months.
+- Delete prospect and contact details when the outreach purpose ends, consent is withdrawn, the person requests deletion, or the Owner determines they are no longer necessary, subject to an approved legal-retention requirement.
+- Keep only a minimal suppression record for as long as needed to prevent accidental recontact; restrict access to it and delete it when no longer necessary.
+- Record the review date and deletion date in the private system.
+
+The Owner and a South African privacy/compliance adviser must confirm the final retention period, deletion exceptions, responsible party, operator relationships, security safeguards, and response process for data-subject requests.
+
+## 8. Proposed prospect criteria
+
+A prospect may be considered only after the consent process is approved and should meet most of the following criteria:
 
 - A local, owner-operated food seller, takeaway shop, small café, caterer, or home-based food business.
-- A publicly visible business presence or contact channel that permits reasonable business enquiries.
+- A publicly visible business presence or contact channel that permits a reasonable one-time consent enquiry, subject to compliance review.
 - A clearly understandable food offer that could be represented accurately in one or two simple promotional assets.
 - Publicly available business information that can be verified without collecting unnecessary personal data.
-- A business that appears to serve a local area where a small promotional asset could be relevant.
 - No need for SYNTRIX to make unsupported claims, handle payments, or access private customer information.
 
-Exclude businesses where the initial contact would require scraping private data, bypassing platform rules, sending bulk unsolicited messages, making regulated claims, handling payments, or promising results.
+Exclude businesses where contact would require scraping private data, bypassing platform rules, sending bulk unsolicited messages, making regulated claims, handling payments, or promising results.
 
-## Prospect record fields
+## 9. Owner approval record
 
-The Owner should approve each record before any contact. Keep the list minimal and do not store unnecessary personal information.
+Before any contact, the Owner must approve all of the following:
 
-```text
-Business name:
-Public business page or website:
-Public contact channel:
-Area served:
-Why the business appears relevant:
-Source checked on:
-Approved for outreach: YES / NO
-Owner notes:
-```
-
-Do not place passwords, private account credentials, payment details, identity documents, or sensitive customer data in the repository.
-
-## Draft outreach message
-
-This wording is a draft only. The Owner must approve the final message, recipient, channel, timing, and any price before sending.
-
-```text
-Subject: A simple promotional design idea for [BUSINESS NAME]
-
-Hi [NAME / BUSINESS TEAM],
-
-I’m preparing a small sample service for local food businesses: clear promotional graphics for an offer, menu item, or weekend special.
-
-I noticed [SPECIFIC, PUBLICLY VISIBLE REASON FOR RELEVANCE]. I drafted a sample idea for the type of promotion a business like yours could use. It is only a concept and does not claim to represent your current menu or prices.
-
-Would you be open to reviewing a short sample and telling us whether this type of design would be useful? There is no obligation. If you are not interested, no further message will be sent.
-
-Regards,
-[OWNER-APPROVED NAME]
-[SYNTRIX CONTACT CHANNEL]
-```
-
-The bracketed fields must be completed only with verified information. Do not state that the business has a problem, achieved a result, or needs a service unless the business has said so.
-
-## Optional follow-up draft
-
-Use only if the Owner approves the timing and the original channel permits a follow-up. Do not send more than the Owner-approved number of messages.
-
-```text
-Hi [NAME / BUSINESS TEAM], just following up once on the sample-design idea I sent on [DATE]. No pressure if it is not relevant. Please let me know if you would like to see the sample, or I will close the conversation here.
-
-Regards,
-[OWNER-APPROVED NAME]
-```
-
-## Approval checklist
-
-Before any outreach, the Owner must approve all of the following:
-
-- The service scope and exclusions in SYN-004.
-- The final pilot price or pricing rule within the revised SYN-004 ranges, or a decision to quote only after a conversation.
-- The private time-and-cost tracking method and the rule that profitability is not assumed.
-- The free-tool workflow and the decision not to purchase credits, subscriptions, upgrades, or paid features.
-- The approved payment arrangement, including availability, fees, and age requirements, if payment is later considered.
-- The exact prospect list and each public contact channel.
-- The final outreach message and any follow-up wording.
-- The sender identity and reply-handling process.
-- The number of prospects, sending window, and stop condition.
-- The platform rules, age requirements, privacy expectations, and any required adult support.
+- SYN-004 scope, provisional price rule, time budgets, and exceedance process.
+- Sender identity and responsible party.
+- Exact service category and consent-request wording.
+- Exact channel and one-time request process.
+- Lawful contact source and recipient list.
+- Private consent and suppression register, access controls, retention rule, and deletion process.
+- Decline, silence, withdrawal, complaint, and stop-contact procedure.
+- Applicable POPIA, CPA, platform, age, and privacy requirements after professional review.
 - The rule that no payment, contract, promise, or client commitment may be made by an agent.
-- The rule that no business content is published without business and Owner approval.
-
-Approval record:
+- The rule that no sample, price, attachment, publication, or marketing message is shared without separate approval.
 
 ```text
 Owner decision: APPROVED / CHANGES REQUESTED / NOT APPROVED
-Approved scope:
-Approved price or pricing rule:
-Approved prospect list:
-Approved message:
-Approved channel and sending window:
+Compliance review completed by:
+Approved responsible party and sender:
+Approved service category:
+Approved consent-request wording version:
+Approved channel:
+Approved prospect list / source rule:
+Approved register location and access controls:
+Approved retention and deletion rule:
 Approved by:
 Date:
 Notes:
 ```
 
-## Proposed low-risk test limits
-
-These are suggestions for Owner review, not authorization:
-
-- Start with no more than three prospects.
-- Use one individually reviewed message per prospect.
-- Send no message until the Owner records approval for the exact recipient and wording.
-- Stop immediately if a recipient declines, asks not to be contacted, or raises a complaint.
-- Do not send attachments or links unless the Owner approves them and the recipient has indicated they want them.
-- Record only the minimum status needed: not contacted, sent, replied, declined, or closed.
-
-## Current status and blockers
+## 10. Current status and blockers
 
 - **Outreach:** Not started.
+- **Consent requests:** Not started.
 - **Publication:** Not started.
 - **Spending:** None.
+- **Payments:** None accepted.
 - **Commitments:** None.
-- **Blocker:** Owner approval is required before any prospect list is selected for use, message is sent, or sample is shared externally.
+- **Blocker:** Owner approval and appropriate South African POPIA/CPA/platform compliance review are required before any contact or register creation.
+
+**Current status remains:** `REVIEW`.
+
+## Reference
+
+[1]: https://inforegulator.org.za/wp-content/uploads/2020/07/GUIDANCE-NOTE-ON-DIRECT-MARKETING-IN-TERMS-OF-THE-PROTECTION-OF-PERSONAL-INFORMATION-ACT-4-OF-2013-POPIA.pdf "Information Regulator Guidance Note on Direct Marketing under POPIA"
