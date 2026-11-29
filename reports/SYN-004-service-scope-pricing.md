@@ -148,7 +148,7 @@ The pricing, VAT, payment, refund, licensing, consumer-law, and data-protection 
 
 ## 10. Age, trusted-adult, and legal-responsibility safeguards
 
-If the Owner is under 18, an appropriate trusted adult must be involved before contracts, business registration, tax decisions, payment arrangements, customer commitments, platform accounts, or other legally or financially significant steps. The Owner must identify the appropriate adult support and obtain any required permissions before proceeding.
+If the Owner is under 18, an appropriate trusted adult must be involved before contracts, business registration, tax decisions, payment arrangements, customer commitments, platform accounts, or other legally or financially significant steps. The Owner must identify the appropriate adult support and obtain any required permissions before proceeding. Depending on the advice received and the permissions that apply, the trusted adult may help review platform age and identity rules, review draft terms and approval records, assist with private recordkeeping and escalation, or participate in an account, contracting, or payment process only where the trusted adult is properly authorised to do so. This involvement does not by itself establish legal authority, capacity, ownership, or responsibility; the trusted adult's exact role must be confirmed before activity begins.
 
 Contracts, business registration, tax, payment arrangements, consumer obligations, data-protection duties, licensing, and legal responsibility require appropriate South African professional review. Do not assume that this report establishes capacity, registration, tax treatment, enforceability, or compliance.
 
@@ -156,7 +156,7 @@ Never bypass a platform's age, identity, verification, or account restrictions. 
 
 ## 11. Definition of done
 
-SYN-004 is ready for review when the scope, exclusions, provisional pricing, maximum time budgets, exceedance review, deliverable formats, source-file ownership, payment/VAT/cancellation/refund controls, asset licensing, profitability tracking, free-tool workflow, quality checklist, and approval gates are documented. Those elements are documented here.
+SYN-004 is ready for review when the scope, exclusions, provisional pricing, maximum time budgets, exceedance review, deliverable formats, source-file ownership, payment/VAT/cancellation/refund controls, asset licensing, profitability tracking, free-tool workflow, quality checklist, approval gates, post-consent customer journey, commercial viability measures, pilot success and stop criteria, feedback deadline and inactive-job rules, quotation template, customer intake template, payment-verification procedure, responsibility matrix, customer-material and AI-tool controls, incident-response process, retention and deletion controls, and practical professional-review routes are documented. Those elements are documented in Sections 1–21.
 
 **Current status remains:** `REVIEW`.
 
@@ -183,7 +183,7 @@ For each job, calculate:
 (money actually received − direct costs and payment fees) ÷ total actual hours
 ```
 
-**Proposed pilot success criteria for Owner approval:** after three completed, approved pilot jobs, at least two are delivered within the relevant time budget; the average effective hourly return is at or above the approved floor; there are no unresolved complaints, payment disputes, privacy incidents, or licensing problems; and the Owner has enough information to decide whether to continue, change the scope, or stop. No revenue, demand, or profitability is assumed before those criteria are tested.
+**Proposed pilot success criteria for Owner approval:** after three completed, Owner-approved, and paid pilot jobs, with payment verified under Section 17, at least two are delivered within the relevant time budget; the average effective hourly return is at or above the approved floor; there are no unresolved complaints, payment disputes, privacy incidents, or licensing problems; and the Owner has enough information to decide whether to continue, change the scope, or stop. No revenue, demand, or profitability is assumed before those criteria are tested.
 
 **Stop and review immediately** if there is an unapproved contact, payment, commitment, privacy incident, breach, rights complaint, suspected fraud, age/identity issue, or legal uncertainty. The Owner should also pause the pilot if two jobs fall below the approved hourly floor, if a job exceeds its time budget without approval, if no suitable paid work is obtained after the Owner-approved test window, or if the work repeatedly requires out-of-scope effort. The Owner decides whether to revise, seek advice, or close the pilot.
 

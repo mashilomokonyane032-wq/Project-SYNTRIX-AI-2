@@ -203,11 +203,10 @@ Hello [NAME / BUSINESS TEAM],
 
 Thank you. We recorded your consent on [DATE AND TIME] to receive information about promotional design services for local food businesses through [EXACT CHANNEL]. You may withdraw that consent or ask us to stop at any time by replying STOP or contacting [STOP-CONTACT ADDRESS / CHANNEL].
 
-If you would like to ask about the service, please send:
+If you would like to ask about the service, please reply on this same channel, [EXACT CHANNEL], for which your consent was recorded. Follow-up will remain restricted to this channel unless you provide separate consent for another channel. Please send:
 - the type of offer or menu item;
 - the preferred format;
-- the date or deadline; and
-- the best approved contact channel.
+- the date or deadline.
 
 We will first confirm the scope and send a quotation for Owner approval. No work, payment, publication, or commitment starts until the quotation, intake information, payment arrangement, and any required customer approvals are confirmed.
 
